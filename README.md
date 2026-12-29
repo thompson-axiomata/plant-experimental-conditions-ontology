@@ -21,4 +21,4 @@ Note that this file is subject to frequent changes, and may contain terms that w
 
 ** DO NOT EDIT peco.obo OR peco.owl **
 
-
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
