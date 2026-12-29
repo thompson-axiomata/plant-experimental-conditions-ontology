@@ -1,8 +1,12 @@
-## Plant Experimental Conditions Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Plant Experimental Conditions Ontology · Independent study guide
 
 [Explore Plant Experimental Conditions Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#peco-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/peco/) · [Publisher resource](https://obofoundry.org/ontology/peco.html)
 
 2025-12-02 · Planteome. Release OWL. Imported files are not included. [Publisher download](https://raw.githubusercontent.com/Planteome/plant-experimental-conditions-ontology/a2d50163cad0b6a55f956de30d91b0f11815029d/peco.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Plant Experimental Conditions Ontology (PECO) architecture: domain"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/plant-experimental-conditions-ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/plant-experimental-conditions-ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Plant Experimental Conditions Ontology, 32 of its best-connected classes"></a></p>
 
@@ -52,5 +56,3 @@ Note that if you are NOT a Planteome ontology developer then you are probably in
 Note that this file is subject to frequent changes, and may contain terms that will later destroyed (permanently deleted from the ontology, rather than made obsolete). Users should use this file with caution.
 
 ** DO NOT EDIT peco.obo OR peco.owl **
-
-
